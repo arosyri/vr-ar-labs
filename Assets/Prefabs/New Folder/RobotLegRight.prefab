@@ -815,6 +815,8 @@ GameObject:
   - component: {fileID: 956095746562181307}
   - component: {fileID: 1656495546333027196}
   - component: {fileID: 3272019491530802156}
+  - component: {fileID: -4251723673725806662}
+  - component: {fileID: 4395951937006500734}
   m_Layer: 0
   m_Name: RobotLegRight
   m_TagString: Untagged
@@ -942,3 +944,38 @@ MonoBehaviour:
   titleText: {fileID: 3214030689061495494}
   descriptionText: {fileID: 2673926656973148259}
   height: 0.45
+--- !u!114 &-4251723673725806662
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7988110399316941498}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aa584fbee541324448dd18d8409c7a41, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: PhotonUnityNetworking::Photon.Pun.PhotonView
+  ObservedComponentsFoldoutOpen: 1
+  Group: 0
+  prefixField: -1
+  Synchronization: 2
+  OwnershipTransfer: 1
+  observableSearch: 2
+  ObservedComponents:
+  - {fileID: 4395951937006500734}
+  sceneViewId: 0
+  InstantiationId: 0
+  isRuntimeInstantiated: 0
+--- !u!114 &4395951937006500734
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7988110399316941498}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 310029ee55955994d950907b3f65ee6e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NetworkedPart
