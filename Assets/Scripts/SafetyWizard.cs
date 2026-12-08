@@ -4,6 +4,9 @@ using TMPro;
 
 public class SafetyWizard : MonoBehaviour
 {
+    [Header("Network")]
+    public ReportClient reportClient;
+
     [Header("Pages")]
     public GameObject formPage;
     public GameObject instructionPage;
@@ -111,6 +114,7 @@ public class SafetyWizard : MonoBehaviour
         userId = System.Guid.NewGuid().ToString();
         startTime = Time.time;
         ShowQuestion();
+        if (reportClient != null) reportClient.ResetStatus();
     }
 
     void ShowQuestion()
@@ -171,6 +175,7 @@ public class SafetyWizard : MonoBehaviour
             "Result: " + (passed ? "PASSED" : "FAILED");
 
         Debug.Log("Wizard finished. " + resultText.text.Replace("\n", " | "));
+        if (reportClient != null) reportClient.SendReport(this);
         ShowStep(Step.Result);
     }
 

@@ -56,6 +56,7 @@
     <Compile Include="Assets\Scripts\RobotPart.cs" />
     <Compile Include="Assets\Scripts\AssemblySocket.cs" />
     <Compile Include="Assets\Scripts\UIDebag.cs" />
+    <Compile Include="Assets\Scripts\ReportClient.cs" />
     <Compile Include="Assets\Scripts\PlayerController.cs" />
     <Compile Include="Assets\Scripts\PartInfo.cs" />
     <Compile Include="Assets\Scripts\DangerZone.cs" />
@@ -67,6 +68,7 @@
     <Compile Include="Assets\Scripts\AssemblyZone.cs" />
     <Compile Include="Assets\Scripts\SafetyWizard.cs" />
     <Compile Include="Assets\Scripts\GazeInspector.cs" />
+    <Compile Include="Assets\Scripts\SensorClient.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="Assets\TextMesh Pro\Shaders\TMPro.cginc" />
